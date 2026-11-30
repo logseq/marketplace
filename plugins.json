@@ -1,5 +1,5 @@
 {
-  "datetime": 1795586991625,
+  "datetime": 1796025110738,
   "packages": [
     {
       "title": "DualTran Translate",
@@ -32,6 +32,19 @@
       "supportsDB": false,
       "id": "manopaduri-logseq-kpm-property-rotator",
       "addedAt": 1785126371000
+    },
+    {
+      "title": "Aktar",
+      "description": "Paste or drop files into a block and get links from your own S3, Cloudflare R2 or Backblaze B2 bucket. Location removed from photos, destinations from the Aktar apps.",
+      "author": "Mert Topuz",
+      "repo": "getaktar/logseq",
+      "icon": "./icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": false,
+      "web": false,
+      "id": "aktar",
+      "addedAt": 1795803466000
     },
     {
       "title": "Archivist",
@@ -2784,6 +2797,15 @@
       ],
       "id": "logseq-lilypond",
       "addedAt": 1677705549000
+    },
+    {
+      "title": "Link Health",
+      "description": "Find broken block references, empty referenced pages and orphan pages in your graph, with a health score and a saved report page.",
+      "author": "JUDESTRAHM",
+      "repo": "JUDESTRAHM/logseq-link-health",
+      "icon": "icon.png",
+      "id": "logseq-link-health",
+      "addedAt": 1795728219000
     },
     {
       "title": "Link Preview",
