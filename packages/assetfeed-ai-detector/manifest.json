@@ -1,0 +1,8 @@
+{
+  "title": "AI Detector by AssetFeed",
+  "description": "Checks a page or selected blocks for AI-written text and shows the AI-written share, the verdict and the flagged paragraphs. English only, needs an AssetFeed API key.",
+  "author": "AssetFeed",
+  "repo": "assetfeed/logseq-ai-detector",
+  "icon": "icon.png",
+  "supportsDB": false
+}
