@@ -1,7 +1,7 @@
 {
   "title": "MIND",
   "description": "Ask your MIND knowledge graph from any block, save blocks and pages to MIND as private entries, and pull in today's MIND to-dos.",
-  "author": "theastraway",
+  "author": "Anthony Conti / Astra AI",
   "repo": "theastraway/logseq-mind",
   "icon": "icon.png",
   "supportsDB": true
