@@ -1,0 +1,9 @@
+{
+  "title": "Obsidian-style Graph",
+  "description": "Obsidian-style global and local graph for Logseq DB graphs: smooth physics, neighbor highlighting, zoom-based labels, filters, color groups and tunable forces.",
+  "author": "biel0091",
+  "repo": "biel0091/logseq-obsidian-graph",
+  "icon": "icon.svg",
+  "supportsDB": true,
+  "supportsDBOnly": true
+}
