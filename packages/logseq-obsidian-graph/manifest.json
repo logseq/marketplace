@@ -4,6 +4,7 @@
   "author": "biel0091",
   "repo": "biel0091/logseq-obsidian-graph",
   "icon": "icon.svg",
+  "sponsors": ["https://ko-fi.com/bielzero091"],
   "supportsDB": true,
   "supportsDBOnly": true
 }
