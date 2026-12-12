@@ -1,9 +1,9 @@
 {
-  "datetime": 1796025110738,
+  "datetime": 1797065357562,
   "packages": [
     {
       "title": "DualTran Translate",
-      "description": "Translate blocks and pages in place, keeping the original above the translation. Google works without a key; any OpenAI-compatible endpoint works with your own key.",
+      "description": "Open-source (MPL-2.0) bilingual translation: keep the source block and add the translation underneath. Google or your own AI model (BYOK).",
       "author": "seigwen",
       "repo": "seigwen/dualtran-logseq",
       "icon": "icon.png",
@@ -56,6 +56,16 @@
       "effect": true,
       "id": "archivist-gg",
       "addedAt": 1776766208000
+    },
+    {
+      "title": "AI Detector by AssetFeed",
+      "description": "Checks a page or selected blocks for AI-written text and shows the AI-written share, the verdict and the flagged paragraphs. English only, needs an AssetFeed API key.",
+      "author": "AssetFeed",
+      "repo": "assetfeed/logseq-ai-detector",
+      "icon": "icon.png",
+      "supportsDB": false,
+      "id": "assetfeed-ai-detector",
+      "addedAt": 1795909559000
     },
     {
       "title": "Asyntai AI Chatbot",
@@ -206,6 +216,20 @@
       "supportsDBOnly": true,
       "id": "degrande-colors",
       "addedAt": 1775134940000
+    },
+    {
+      "title": "Desearch",
+      "description": "Search the web with Desearch and insert cited links into Logseq. Requires your own Desearch API key.",
+      "author": "Desearch",
+      "repo": "Desearch-ai/desearch-logseq-plugin",
+      "icon": "icon.svg",
+      "theme": false,
+      "web": false,
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "desearch",
+      "addedAt": 1796153866000
     },
     {
       "title": "flomo_memos_sync",
@@ -1331,6 +1355,16 @@
       "effect": true,
       "id": "logseq-coding-cli-monitor",
       "addedAt": 1777294086000
+    },
+    {
+      "title": "Collapsed Block Indicator",
+      "description": "Always show the fold arrow on collapsed blocks, not only on hover. Colored with your accent color, a custom color, or no color.",
+      "author": "deltahoch3",
+      "repo": "deltahoch3/logseq-collapsed-block-indicator",
+      "icon": "icon.png",
+      "supportsDB": true,
+      "id": "logseq-collapsed-block-indicator",
+      "addedAt": 1796463327000
     },
     {
       "title": "Color Markup",
@@ -3255,6 +3289,16 @@
       "addedAt": 1728657465000
     },
     {
+      "title": "MIND",
+      "description": "Ask your MIND knowledge graph from any block, save blocks and pages to MIND as private entries, and pull in today's MIND to-dos.",
+      "author": "Anthony Conti / Astra AI",
+      "repo": "theastraway/logseq-mind",
+      "icon": "icon.png",
+      "supportsDB": true,
+      "id": "logseq-mind",
+      "addedAt": 1796376195000
+    },
+    {
       "title": "Logseq Mind Map",
       "description": "A mind map plugin for Logseq. Support plugin mode and Web mode, Web mode address: https://logseq-mind-map.vercel.app/",
       "author": "b-yp",
@@ -3452,6 +3496,20 @@
       "effect": true,
       "id": "logseq-notion-sync",
       "addedAt": 1684585696000
+    },
+    {
+      "title": "Obsidian-style Graph",
+      "description": "Obsidian-style global and local graph for Logseq DB graphs: smooth physics, neighbor highlighting, zoom-based labels, filters, color groups and tunable forces.",
+      "author": "biel0091",
+      "repo": "biel0091/logseq-obsidian-graph",
+      "icon": "icon.svg",
+      "sponsors": [
+        "https://ko-fi.com/bielzero091"
+      ],
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-obsidian-graph",
+      "addedAt": 1796667136000
     },
     {
       "title": "Logseq OCR",
@@ -3740,6 +3798,17 @@
       "addedAt": 1651943131000
     },
     {
+      "title": "PDF Export (DB)",
+      "description": "Export pages of a Logseq DB graph as clean PDF files.",
+      "author": "yypsiloolo",
+      "repo": "yypsiloolo/logseq-pdf-export",
+      "icon": "./icon.png",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-pdf-export",
+      "addedAt": 1796418693000
+    },
+    {
       "title": "PDF Export Plugin",
       "description": "A plugin to export a logseq page as PDF with custom css support for export",
       "author": "Aryan Sawhney",
@@ -3991,6 +4060,18 @@
       "theme": false,
       "id": "logseq-plugin-better-tasks",
       "addedAt": 1688305677000
+    },
+    {
+      "title": "Bevia",
+      "description": "Connects your notes for you: what agrees, what changed and where each idea came from. Then use it as private AI memory, with sources and dates. Needs the free Bevia app. Stays on your computer.",
+      "author": "Bevia",
+      "repo": "NeuroverseOS/logseq-plugin-bevia",
+      "icon": "icon.png",
+      "effect": false,
+      "web": false,
+      "supportsDB": false,
+      "id": "logseq-plugin-bevia",
+      "addedAt": 1796688519000
     },
     {
       "title": "Logseq Plugin Bidi",
@@ -4761,6 +4842,17 @@
       "supportsDB": false,
       "id": "logseq-plugin-task-unschedule",
       "addedAt": 1772791317000
+    },
+    {
+      "title": "Taskade",
+      "description": "Import the open tasks of a Taskade project as TODO blocks, and send a block to a Taskade project as a task.",
+      "author": "John Xie",
+      "repo": "johnxie/logseq-plugin-taskade",
+      "icon": "icon.png",
+      "theme": false,
+      "effect": false,
+      "id": "logseq-plugin-taskade",
+      "addedAt": 1796816405000
     },
     {
       "title": "TelepathyQR",
@@ -5541,6 +5633,19 @@
       "addedAt": 1650123325000
     },
     {
+      "title": "Gospel Library Scripture Auto-Linker",
+      "description": "Automatically turns pasted Gospel Library URLs and scripture references, such as [[1 Nephi 3:7]], into linked Logseq pages and clickable Gospel Library links that jump straight to and highlight the exact verse.",
+      "author": "theThirdBeach",
+      "repo": "theThirdBeach/logseq-scripture-linker",
+      "icon": "./icon.svg",
+      "theme": false,
+      "web": false,
+      "supportsDB": true,
+      "effect": false,
+      "id": "logseq-scripture-linker",
+      "addedAt": 1796441575000
+    },
+    {
       "title": "Scroll past bottom",
       "description": "Allows you to scroll past the bottom of a page",
       "repo": "RubenSmn/logseq-scroll-past-bottom",
@@ -5748,7 +5853,7 @@
     },
     {
       "title": "Logseq Snippets",
-      "description": "A powerful text expansion plugin with dynamic variables, multi-line support, and smart features. Transform short triggers into longer text with {date}, {time}, {clipboard} variables, import/export, and customizable behavior.",
+      "description": "Expand short triggers into reusable text and multiple Logseq blocks. Supports dynamic variables, clipboard insertion, cursor placement, and snippet import and export.",
       "author": "Martin Möller",
       "repo": "martinmoeller/logseq-snippets",
       "icon": "icon.svg",
@@ -6422,6 +6527,16 @@
       "effect": true,
       "id": "logseq-tweet-plugin",
       "addedAt": 1643178114000
+    },
+    {
+      "title": "Typewriter Theme",
+      "description": "Minimal warm-paper light & dark theme for Logseq, ported from Obsidian Typewriter.",
+      "author": "sealeelike",
+      "repo": "sealeelike/logseq-typewriter",
+      "icon": "icon.png",
+      "theme": true,
+      "id": "logseq-typewriter",
+      "addedAt": 1796538049000
     },
     {
       "title": "Typewriter Mode",
