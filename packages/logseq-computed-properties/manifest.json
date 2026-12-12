@@ -1,0 +1,11 @@
+{
+  "title": "Computed Properties",
+  "description": "Formula and rollup properties for Logseq DB graphs: write a formula once, results are stored as real properties you can sort, filter and query",
+  "author": "Danzu",
+  "repo": "hdansou/logseq-computed-properties",
+  "icon": "./icon.svg",
+  "theme": false,
+  "web": true,
+  "supportsDB": true,
+  "supportsDBOnly": true
+}
