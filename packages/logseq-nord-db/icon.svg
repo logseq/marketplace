@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Nord DB</title>
+  <desc id="desc">Logseq blocks styled with the Arctic Nord color palette.</desc>
+  <rect width="128" height="128" fill="#2e3440"/>
+  <rect x="8" y="8" width="112" height="112" rx="22" fill="#3b4252" stroke="#4c566a" stroke-width="4"/>
+  <path d="M28 42v52M28 68h16v26h16" fill="none" stroke="#434c5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="28" cy="34" r="7" fill="#88c0d0"/>
+  <rect x="44" y="28" width="60" height="12" rx="6" fill="#eceff4"/>
+  <circle cx="44" cy="68" r="7" fill="#81a1c1"/>
+  <rect x="60" y="62" width="44" height="12" rx="6" fill="#e5e9f0"/>
+  <circle cx="60" cy="94" r="7" fill="#a3be8c"/>
+  <rect x="76" y="88" width="28" height="12" rx="6" fill="#d8dee9"/>
+</svg>
