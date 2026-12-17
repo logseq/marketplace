@@ -1,0 +1,11 @@
+{
+  "title": "Nord DB",
+  "description": "Nord Light, Nord Dark, and CachyOS Nord themes for Logseq DB.",
+  "author": "Dhruv Mittal",
+  "repo": "dhruvmittal/logseq-nord-db",
+  "icon": "icon.svg",
+  "theme": true,
+  "effect": false,
+  "supportsDB": true,
+  "supportsDBOnly": true
+}
