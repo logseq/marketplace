@@ -1,5 +1,5 @@
 {
-  "datetime": 1797065357562,
+  "datetime": 1797492328514,
   "packages": [
     {
       "title": "DualTran Translate",
@@ -1428,6 +1428,19 @@
       "addedAt": 1744406282000
     },
     {
+      "title": "Computed Properties",
+      "description": "Formula and rollup properties for Logseq DB graphs: write a formula once, results are stored as real properties you can sort, filter and query",
+      "author": "Danzu",
+      "repo": "hdansou/logseq-computed-properties",
+      "icon": "./icon.svg",
+      "theme": false,
+      "web": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-computed-properties",
+      "addedAt": 1797105544000
+    },
+    {
       "title": "Con§tel",
       "description": "Split view: interactive constellation graph alongside the native editor. Navigate your knowledge graph with search, property filters, and navigation history.",
       "author": "hspencer",
@@ -2594,6 +2607,18 @@
       "addedAt": 1642746924000
     },
     {
+      "title": "Inkwell Companion",
+      "description": "Fixes for Logseq DB graphs that CSS alone can't make: export tag and query tables to CSV or JSON, fit embedded tweets. Each fix has its own switch. Works with any theme.",
+      "author": "Danzu",
+      "repo": "hdansou/logseq-inkwell-companion",
+      "icon": "icon.png",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "effect": true,
+      "id": "logseq-inkwell-companion",
+      "addedAt": 1797180071000
+    },
+    {
       "title": "Inkwell theme",
       "description": "Quiet, ink-toned themes for Logseq DB graphs, in light and dark. Slate: deep slate and oxblood on Apple system greys.",
       "author": "Danzu",
@@ -3477,6 +3502,19 @@
       "supportsDBOnly": true,
       "id": "logseq-nodebuddy-plugin",
       "addedAt": 1768016038000
+    },
+    {
+      "title": "Nord DB",
+      "description": "Nord Light, Nord Dark, and CachyOS Nord themes for Logseq DB.",
+      "author": "Dhruv Mittal",
+      "repo": "dhruvmittal/logseq-nord-db",
+      "icon": "icon.svg",
+      "theme": true,
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-nord-db",
+      "addedAt": 1797197390000
     },
     {
       "title": "Nostr sync",
@@ -4423,6 +4461,18 @@
       "theme": false,
       "id": "logseq-plugin-highlights-extractor",
       "addedAt": 1652300645000
+    },
+    {
+      "title": "Journal Grid",
+      "description": "Your Logseq DB journal as a month: one row per day, one column per habit property, a sleep line, and a calendar with streaks. Log habits right from the grid.",
+      "author": "Danzu",
+      "repo": "hdansou/logseq-journal-grid",
+      "icon": "icon.svg",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-plugin-journal-grid",
+      "addedAt": 1797104105000
     },
     {
       "title": "Jump to block",
