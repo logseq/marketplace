@@ -1,0 +1,12 @@
+{
+  "title": "Lecturer",
+  "description": "Write lectures and slides in a Logseq DB graph. Use the separate Logseq Lecturer desktop app to generate interactive HTML slides and PDF handouts.",
+  "author": "Logseq Lecturer contributors",
+  "repo": "secondbrain-tools/logseq-lecturer",
+  "icon": "icon.svg",
+  "theme": false,
+  "web": false,
+  "effect": false,
+  "supportsDB": true,
+  "supportsDBOnly": true
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 42" width="512" height="512" fill="none" role="img" aria-labelledby="t">
+  <title id="t">Logseq Lecturer</title>
+  <path d="M3 16v19a3 3 0 0 0 3 3h26M8 10v19a3 3 0 0 0 3 3h26" stroke="#08776d" stroke-width="3" stroke-linecap="round"/>
+  <rect x="12" y="3" width="29" height="24" rx="4" fill="#08776d"/>
+  <path d="M23 10h12m-9 5h9m-9 5h6" stroke="#fff" stroke-width="2.1" stroke-linecap="round"/>
+  <g fill="#fff">
+    <circle cx="18" cy="10" r="1.8"/>
+    <circle cx="21.5" cy="15" r="1.4"/>
+    <circle cx="21.5" cy="20" r="1.4"/>
+  </g>
+</svg>
