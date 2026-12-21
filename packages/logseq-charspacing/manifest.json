@@ -1,11 +1,9 @@
 {
-  "title": "Char Spacing",
+  "title": "Char Spacing Rev",
   "description": "Add space between Chinese and ASCII characters to make document look nicer.",
-  "author": "sethyuan",
-  "repo": "sethyuan/logseq-plugin-charspacing",
+  "author": "ehehela",
+  "repo": "ehehela/logseq-plugin-charspacing",
   "icon": "./icon.png",
-  "sponsors": [
-    "https://www.buymeacoffee.com/sethyuan"
-  ],
-  "effect": true
+  "effect": true,
+  "supportsDB": true
 }
