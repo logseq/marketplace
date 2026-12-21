@@ -1,0 +1,10 @@
+{
+  "title": "Web Archive Viewer",
+  "description": "Read and annotate native HTML and MHTML assets in Logseq DB graphs.",
+  "author": "ehehela",
+  "repo": "ehehela/logseq-db-web-archive-viewer",
+  "icon": "icon.png",
+  "effect": true,
+  "supportsDB": true,
+  "supportsDBOnly": true
+}
