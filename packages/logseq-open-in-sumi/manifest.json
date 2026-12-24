@@ -1,0 +1,8 @@
+{
+  "title": "Open in Sumi",
+  "description": "Open the current page or today's journal in Sumi, a native outliner for Mac, iPhone and iPad that works on your Logseq Markdown graph. Sumi is a separate paid app with a 14-day free trial.",
+  "author": "Berzan Mikaili",
+  "repo": "bmikaili/logseq-open-in-sumi",
+  "icon": "icon.svg",
+  "supportsDB": false
+}
