@@ -1,0 +1,8 @@
+{
+  "title": "Slashtype",
+  "description": "Expand /keyword text snippets in Logseq blocks and optionally sync one library across desktop, browser, and editors.",
+  "author": "Slashtype",
+  "repo": "founden-bot/slashtype-logseq",
+  "icon": "./icon.png",
+  "web": true
+}
