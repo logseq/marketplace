@@ -1,0 +1,10 @@
+{
+  "title": "Property Visibility",
+  "description": "Show, hide, or reveal selected properties on hover in Logseq DB.",
+  "author": "ehehela",
+  "repo": "ehehela/logseq-property-visibility",
+  "icon": "./icon.png",
+  "supportsDB": true,
+  "supportsDBOnly": true,
+  "effect": true
+}
