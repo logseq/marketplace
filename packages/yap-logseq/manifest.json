@@ -1,0 +1,8 @@
+{
+  "title": "Yap",
+  "description": "Local on-device voice dictation and audio transcription inside Logseq blocks with custom words and page-title spelling. No API key or cloud upload.",
+  "author": "Yap",
+  "repo": "founden-bot/yap-logseq",
+  "icon": "./icon.png",
+  "web": true
+}
