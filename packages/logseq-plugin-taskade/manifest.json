@@ -1,0 +1,9 @@
+{
+  "title": "Taskade",
+  "description": "Import the open tasks of a Taskade project as TODO blocks, and send a block to a Taskade project as a task.",
+  "author": "John Xie",
+  "repo": "johnxie/logseq-plugin-taskade",
+  "icon": "icon.png",
+  "theme": false,
+  "effect": false
+}

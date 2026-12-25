@@ -1,0 +1,12 @@
+{
+  "title": "Desearch",
+  "description": "Search the web with Desearch and insert cited links into Logseq. Requires your own Desearch API key.",
+  "author": "Desearch",
+  "repo": "Desearch-ai/desearch-logseq-plugin",
+  "icon": "icon.svg",
+  "theme": false,
+  "web": false,
+  "effect": false,
+  "supportsDB": true,
+  "supportsDBOnly": true
+}

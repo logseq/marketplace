@@ -1,0 +1,8 @@
+{
+  "title": "Typewriter Theme",
+  "description": "Minimal warm-paper light & dark theme for Logseq, ported from Obsidian Typewriter.",
+  "author": "sealeelike",
+  "repo": "sealeelike/logseq-typewriter",
+  "icon": "icon.png",
+  "theme": true
+}

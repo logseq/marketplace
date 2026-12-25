@@ -1,0 +1,8 @@
+{
+  "title": "Collapsed Block Indicator",
+  "description": "Always show the fold arrow on collapsed blocks, not only on hover. Colored with your accent color, a custom color, or no color.",
+  "author": "deltahoch3",
+  "repo": "deltahoch3/logseq-collapsed-block-indicator",
+  "icon": "icon.png",
+  "supportsDB": true
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Text Replacement",
+  "description": "Replace text as you type with configurable rules.",
+  "author": "ehehela",
+  "repo": "ehehela/logseq-plugin-text-replacement",
+  "icon": "./icon.png",
+  "supportsDB": true,
+  "supportsDBOnly": true,
+  "effect": true
+}

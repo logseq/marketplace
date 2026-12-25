@@ -1,0 +1,10 @@
+{
+  "title": "Journal Grid",
+  "description": "Your Logseq DB journal as a month: one row per day, one column per habit property, a sleep line, and a calendar with streaks. Log habits right from the grid.",
+  "author": "Danzu",
+  "repo": "hdansou/logseq-journal-grid",
+  "icon": "icon.svg",
+  "effect": true,
+  "supportsDB": true,
+  "supportsDBOnly": true
+}

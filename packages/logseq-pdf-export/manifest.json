@@ -1,0 +1,9 @@
+{
+  "title": "PDF Export (DB)",
+  "description": "Export pages of a Logseq DB graph as clean PDF files.",
+  "author": "yypsiloolo",
+  "repo": "yypsiloolo/logseq-pdf-export",
+  "icon": "./icon.png",
+  "supportsDB": true,
+  "supportsDBOnly": true
+}
