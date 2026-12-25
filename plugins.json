@@ -1,5 +1,5 @@
 {
-  "datetime": 1797492328514,
+  "datetime": 1798174405741,
   "packages": [
     {
       "title": "DualTran Translate",
@@ -1191,6 +1191,17 @@
       "addedAt": 1675028902000
     },
     {
+      "title": "Char Spacing Rev",
+      "description": "Add space between Chinese and ASCII characters to make document look nicer.",
+      "author": "ehehela",
+      "repo": "ehehela/logseq-plugin-charspacing",
+      "icon": "./icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "id": "logseq-charspacing",
+      "addedAt": 1639475288000
+    },
+    {
       "title": "logseq-chartrender-plugin",
       "name": "logseq-chartrender-plugin",
       "description": "Easily create pie, line and bar charts using data from your graph.",
@@ -1665,6 +1676,18 @@
       "version": "1.1.1",
       "id": "logseq-db-favorite-tree",
       "addedAt": 1777199661000
+    },
+    {
+      "title": "Web Archive Viewer",
+      "description": "Read and annotate native HTML and MHTML assets in Logseq DB graphs.",
+      "author": "ehehela",
+      "repo": "ehehela/logseq-db-web-archive-viewer",
+      "icon": "icon.png",
+      "effect": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-db-web-archive-viewer",
+      "addedAt": 1797888447000
     },
     {
       "title": "Logseq Deadline Countdown",
@@ -2608,7 +2631,7 @@
     },
     {
       "title": "Inkwell Companion",
-      "description": "Fixes for Logseq DB graphs that CSS alone can't make: export tag and query tables to CSV or JSON, fit embedded tweets. Each fix has its own switch. Works with any theme.",
+      "description": "Fixes for Logseq DB graphs that CSS alone can't make: export tag, All pages and query tables to CSV or JSON, fit embedded tweets. Each fix has its own switch. Works with any theme.",
       "author": "Danzu",
       "repo": "hdansou/logseq-inkwell-companion",
       "icon": "icon.png",
@@ -2831,6 +2854,20 @@
       "theme": true,
       "id": "logseq-laurel-theme",
       "addedAt": 1632625009000
+    },
+    {
+      "title": "Lecturer",
+      "description": "Write lectures and slides in a Logseq DB graph. Use the separate Logseq Lecturer desktop app to generate interactive HTML slides and PDF handouts.",
+      "author": "Logseq Lecturer contributors",
+      "repo": "secondbrain-tools/logseq-lecturer",
+      "icon": "icon.svg",
+      "theme": false,
+      "web": false,
+      "effect": false,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-lecturer",
+      "addedAt": 1797680859000
     },
     {
       "title": "Logseq Library Display",
@@ -3640,6 +3677,16 @@
       "icon": "icon.png",
       "id": "logseq-open-in-external-app",
       "addedAt": 1646733202000
+    },
+    {
+      "title": "Open in Sumi",
+      "description": "Open the current page or today's journal in Sumi, a native outliner for Mac, iPhone and iPad that works on your Logseq Markdown graph. Sumi is a separate paid app with a 14-day free trial.",
+      "author": "Berzan Mikaili",
+      "repo": "bmikaili/logseq-open-in-sumi",
+      "icon": "icon.svg",
+      "supportsDB": false,
+      "id": "logseq-open-in-sumi",
+      "addedAt": 1798114177000
     },
     {
       "title": "Open Logseq Files in VS Code",
@@ -5223,6 +5270,18 @@
       "addedAt": 1777685571000
     },
     {
+      "title": "Property Visibility",
+      "description": "Show, hide, or reveal selected properties on hover in Logseq DB.",
+      "author": "ehehela",
+      "repo": "ehehela/logseq-property-visibility",
+      "icon": "./icon.png",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "effect": true,
+      "id": "logseq-property-visibility",
+      "addedAt": 1797803828000
+    },
+    {
       "title": "logseq-property-visualizer",
       "description": "Visualizing trends in page properties, requires Chart Render and Table render plugin",
       "author": "Aryan Sawhney",
@@ -6204,6 +6263,18 @@
       ],
       "id": "logseq-terminal",
       "addedAt": 1718025165000
+    },
+    {
+      "title": "Text Replacement",
+      "description": "Replace text as you type with configurable rules.",
+      "author": "ehehela",
+      "repo": "ehehela/logseq-plugin-text-replacement",
+      "icon": "./icon.png",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "effect": true,
+      "id": "logseq-text-replacement",
+      "addedAt": 1797867120000
     },
     {
       "title": "Text Toolkit",
@@ -7255,6 +7326,16 @@
       "theme": true,
       "id": "serendipity",
       "addedAt": 1779718097000
+    },
+    {
+      "title": "Slashtype",
+      "description": "Expand /keyword text snippets in Logseq blocks and optionally sync one library across desktop, browser, and editors.",
+      "author": "Slashtype",
+      "repo": "founden-bot/slashtype-logseq",
+      "icon": "./icon.png",
+      "web": true,
+      "id": "slashtype-logseq",
+      "addedAt": 1798136531000
     },
     {
       "title": "Slipbox",
