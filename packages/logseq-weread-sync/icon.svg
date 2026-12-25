@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="wr-g" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4E8CFF"/>
+      <stop offset="1" stop-color="#2A6BE0"/>
+    </linearGradient>
+  </defs>
+  <!-- 圆角徽标底（微信读书蓝） -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#wr-g)"/>
+  <!-- 白色开卷书本 -->
+  <g transform="translate(11 8.75) scale(1.75)" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 7v14"/>
+    <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>
+  </g>
+  <!-- 高亮下划线（书摘） -->
+  <rect x="20" y="49" width="24" height="5" rx="2.5" fill="#FFC94D"/>
+</svg>
