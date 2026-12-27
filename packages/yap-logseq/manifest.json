@@ -1,8 +1,8 @@
 {
   "title": "Yap",
-  "description": "Local on-device voice dictation and audio transcription inside Logseq blocks with custom words and page-title spelling. No API key or cloud upload.",
+  "description": "Speech to text on your own computer: dictate into the current block, or turn a recording into timed blocks. Page names and your own words spelled right. No API key, no upload.",
   "author": "Yap",
   "repo": "founden-bot/yap-logseq",
   "icon": "./icon.png",
-  "web": true
+  "effect": true
 }
