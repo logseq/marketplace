@@ -1,11 +1,9 @@
 {
-  "title": "Text Wrapper",
+  "title": "Text Wrapper Rev",
   "description": "Create your own wrappings with optional key bindings for selected text, a set of useful defaults is also provided.",
-  "author": "sethyuan",
-  "repo": "sethyuan/logseq-plugin-wrap",
+  "author": "ehehela",
+  "repo": "ehehela/logseq-plugin-wrap",
   "icon": "./icon.png",
-  "sponsors": [
-    "https://www.buymeacoffee.com/sethyuan"
-  ],
-  "effect": true
+  "effect": true,
+  "supportsDB": true
 }
