@@ -1,10 +1,10 @@
 {
-  "title": "WeRead Sync",
-  "description": "Sync WeRead with your Logseq.",
-  "author": "sethyuan",
-  "repo": "sethyuan/logseq-plugin-weread-sync",
-  "icon": "./icon.png",
-  "sponsors": [
-    "https://www.buymeacoffee.com/sethyuan"
-  ]
+  "title": "微信读书笔记同步",
+  "description": "增量同步微信读书的书摘与想法到 Logseq DB 图谱：按书籍建页、按章节分组、按划线颜色打标签，支持评论、删除标记与本地缺失补全。",
+  "author": "mindbeta",
+  "repo": "mindbeta/logseq-plugin-weread-sync",
+  "icon": "icon.svg",
+  "supportsDB": true,
+  "supportsDBOnly": true,
+  "web": false
 }
