@@ -1,0 +1,8 @@
+{
+  "title": "ReadMeliora",
+  "description": "Alpha. Sync your ReadMeliora highlights and articles into your Logseq graph.",
+  "author": "David Moffatt",
+  "repo": "DavidMoffatt-web/readmeliora-logseq",
+  "icon": "icon.svg",
+  "supportsDB": false
+}
