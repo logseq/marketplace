@@ -1,5 +1,5 @@
 {
-  "datetime": 1798174405741,
+  "datetime": 1798519130005,
   "packages": [
     {
       "title": "DualTran Translate",
@@ -273,6 +273,16 @@
       "supportsDB": true,
       "id": "gnome-adwaita-theme",
       "addedAt": 1789053531000
+    },
+    {
+      "title": "Grades.com Reviews",
+      "description": "Insert a business's latest Grades.com reviews, a weekly review digest, or its rating and review count with slash commands. Requires a Grades.com account.",
+      "author": "Grades.com",
+      "repo": "smart-sites/logseq-grades-reviews",
+      "icon": "./icon.png",
+      "supportsDB": true,
+      "id": "grades-reviews",
+      "addedAt": 1798451942000
     },
     {
       "title": "OddBox - Gruvbox Theme for LogSeq",
@@ -3384,6 +3394,18 @@
       "addedAt": 1737080412000
     },
     {
+      "title": "Mobile Keyboard Toolbar",
+      "description": "Editing buttons above the iPhone keyboard in the Logseq DB web app.",
+      "author": "PuzzleHeaded555",
+      "repo": "PuzzleHeaded555/logseq-mobile-toolbar",
+      "icon": "./icon.png",
+      "web": true,
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "id": "logseq-mobile-toolbar",
+      "addedAt": 1798148597000
+    },
+    {
       "title": "Mocha Theme",
       "description": "Mocha theme features a light and dark mode with pronounced main content section",
       "author": "blueteafrog",
@@ -5180,6 +5202,15 @@
       "addedAt": 1671120490000
     },
     {
+      "title": "PPT Outline",
+      "description": "Turn the current page into a plain-text slide outline: headings become slides, nested blocks become indented bullets.",
+      "author": "Jimmy",
+      "repo": "dunwar/logseq-ppt-outline",
+      "icon": "icon.png",
+      "id": "logseq-ppt-outline",
+      "addedAt": 1798358295000
+    },
+    {
       "title": "Presenter",
       "description": "Presentation creation from, notes",
       "author": "bdbotond",
@@ -6891,6 +6922,18 @@
       "addedAt": 1674288955000
     },
     {
+      "title": "微信读书笔记同步",
+      "description": "增量同步微信读书的书摘与想法到 Logseq DB 图谱：按书籍建页、按章节分组、按划线颜色打标签，支持评论、删除标记与本地缺失补全。",
+      "author": "mindbeta",
+      "repo": "mindbeta/logseq-plugin-weread-sync",
+      "icon": "icon.svg",
+      "supportsDB": true,
+      "supportsDBOnly": true,
+      "web": false,
+      "id": "logseq-weread-sync",
+      "addedAt": 1676902374000
+    },
+    {
       "title": "Whisper Subtitles for Videos",
       "description": "Generate subtitles with timestamp for videos using local Whisper",
       "author": "usoon",
@@ -7288,6 +7331,16 @@
       "addedAt": 1779486456000
     },
     {
+      "title": "ReadMeliora",
+      "description": "Alpha. Sync your ReadMeliora highlights and articles into your Logseq graph.",
+      "author": "David Moffatt",
+      "repo": "DavidMoffatt-web/readmeliora-logseq",
+      "icon": "icon.svg",
+      "supportsDB": false,
+      "id": "readmeliora",
+      "addedAt": 1798455170000
+    },
+    {
       "title": "Resurface",
       "description": "Passive re-exposure to your past. Injects a section above Linked References on every journal page showing one bullet block per rung of a time-decay ladder (1d, 3d, 1w, 2w, 1mo, 2mo, 6mo, 1y, 2y, 5y, 10y).",
       "author": "kendreaditya",
@@ -7479,6 +7532,26 @@
       "theme": true,
       "id": "xypora-print-theme",
       "addedAt": 1760749797000
+    },
+    {
+      "title": "Yap",
+      "description": "Speech to text on your own computer: dictate into the current block, or turn a recording into timed blocks. Page names and your own words spelled right. No API key, no upload.",
+      "author": "Yap",
+      "repo": "founden-bot/yap-logseq",
+      "icon": "./icon.png",
+      "effect": true,
+      "id": "yap-logseq",
+      "addedAt": 1798213800000
+    },
+    {
+      "title": "YapCam Teleprompter",
+      "description": "Turn Logseq pages and outlines into voice-following teleprompter scripts, check speaking duration (WPM), and hand off scripts to iPhone 4K camera via QR.",
+      "author": "YapCam",
+      "repo": "founden-bot/yapcam-logseq",
+      "icon": "./icon.png",
+      "web": true,
+      "id": "yapcam-logseq",
+      "addedAt": 1798293665000
     }
   ]
 }
