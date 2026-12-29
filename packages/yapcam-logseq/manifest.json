@@ -1,0 +1,8 @@
+{
+  "title": "YapCam Teleprompter",
+  "description": "Turn Logseq pages and outlines into voice-following teleprompter scripts, check speaking duration (WPM), and hand off scripts to iPhone 4K camera via QR.",
+  "author": "YapCam",
+  "repo": "founden-bot/yapcam-logseq",
+  "icon": "./icon.png",
+  "web": true
+}
