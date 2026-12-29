@@ -1,0 +1,8 @@
+{
+  "title": "Yap",
+  "description": "Speech to text on your own computer: dictate into the current block, or turn a recording into timed blocks. Page names and your own words spelled right. No API key, no upload.",
+  "author": "Yap",
+  "repo": "founden-bot/yap-logseq",
+  "icon": "./icon.png",
+  "effect": true
+}
