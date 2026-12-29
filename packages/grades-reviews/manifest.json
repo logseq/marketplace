@@ -1,0 +1,8 @@
+{
+  "title": "Grades.com Reviews",
+  "description": "Insert a business's latest Grades.com reviews, a weekly review digest, or its rating and review count with slash commands. Requires a Grades.com account.",
+  "author": "Grades.com",
+  "repo": "smart-sites/logseq-grades-reviews",
+  "icon": "./icon.png",
+  "supportsDB": true
+}
