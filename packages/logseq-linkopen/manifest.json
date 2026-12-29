@@ -1,0 +1,8 @@
+{
+    "title": "LinkOpen",
+    "description": "Copy a link to a block that stays clickable in Slack, Notion, GitHub and email.",
+    "author": "LinkOpen",
+    "repo": "inlife/logseq-linkopen",
+    "icon": "./icon.png",
+    "supportsDB": true
+}
