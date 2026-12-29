@@ -1,0 +1,7 @@
+{
+  "title": "PPT Outline",
+  "description": "Turn the current page into a plain-text slide outline: headings become slides, nested blocks become indented bullets.",
+  "author": "Jimmy",
+  "repo": "dunwar/logseq-ppt-outline",
+  "icon": "icon.png"
+}
