@@ -1,0 +1,8 @@
+{
+  "title": "Automatio",
+  "description": "Research a question into your blocks with sources, read web pages, and run tasks with an AI agent. Needs an Automatio account.",
+  "author": "Automatio",
+  "repo": "automatio-co/automatio-logseq",
+  "icon": "icon.png",
+  "supportsDB": true
+}
