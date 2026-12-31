@@ -1,6 +1,6 @@
 {
   "title": "Mobile Keyboard Toolbar",
-  "description": "Editing buttons above the iPhone keyboard in the Logseq DB web app.",
+  "description": "Editing buttons above the iPhone or Android keyboard in the Logseq DB web app.",
   "author": "PuzzleHeaded555",
   "repo": "PuzzleHeaded555/logseq-mobile-toolbar",
   "icon": "./icon.png",
