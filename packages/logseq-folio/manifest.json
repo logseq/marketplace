@@ -1,0 +1,10 @@
+{
+  "title": "Logseq Folio",
+  "description": "A multi-source reference manager for Logseq DB. Sync or import from Readwise Reader and Zotero with customizable schemas.",
+  "author": "ThreeIce",
+  "repo": "ThreeIce/logseq-folio",
+  "icon": "icon.svg",
+  "supportsDB": true,
+  "supportsDBOnly": true,
+  "web": true
+}
