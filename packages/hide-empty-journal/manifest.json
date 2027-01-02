@@ -1,0 +1,10 @@
+{
+  "title": "Hide Empty Journal",
+  "description": "Automatically hide empty Daily Journal pages in Logseq's Journals feed, including virtual journal entries without Markdown files.",
+  "author": "laike9m",
+  "repo": "laike9m/HideEmptyJournal",
+  "icon": "icon.png",
+  "theme": false,
+  "effect": true,
+  "supportsDB": true
+}
