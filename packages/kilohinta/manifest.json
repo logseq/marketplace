@@ -1,0 +1,9 @@
+{
+  "title": "Kilohinta Calculator",
+  "description": "Calculate price per kilo (EUR/kg) to compare grocery offers of different pack sizes.",
+  "author": "Kahvi Tarjous",
+  "repo": "kahvitarjous/logseq-kilohinta",
+  "icon": "./icon.png",
+  "theme": false,
+  "effect": false
+}
